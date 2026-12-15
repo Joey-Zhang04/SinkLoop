@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Local model weights, downloaded datasets & heavy run outputs
+models/
+data/
+results/
+*.log
+*.tmp
+*_lla.pt
